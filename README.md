@@ -15,6 +15,8 @@ A useful failure case is a converter that accepts negative distances against the
 
 ## Start here
 
+Returning after a break? Use the [session checklist](PROJECT_STATUS.md#resuming-work) to see what changed and pick up the next task.
+
 1. Review the [machine inventory and PowerShell checks](docs/development/environment-setup.md). Phase 0 requires no package installation.
 2. Follow a request through the [architecture, agent diagram and data model](docs/architecture/system-overview.md).
 3. Review the [decisions and alternatives](docs/decisions/0001-local-mvp.md) and [roadmap with acceptance checks](ROADMAP.md).
